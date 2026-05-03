@@ -9,14 +9,6 @@
       "description": "Concentrated milk proteins and lactose used for texture and richness."
     },
     {
-      "name": "sugar",
-      "category": "sweetener",
-      "risk_level": "moderate",
-      "safe_for": ["general population"],
-      "avoid_for": ["diabetics", "low sugar diet"],
-      "description": "High glycemic carbohydrate that can spike blood glucose levels."
-    },
-    {
       "name": "coconut oil",
       "category": "fat",
       "risk_level": "moderate",
@@ -110,33 +102,6 @@
       "safe_for": ["general population"],
       "avoid_for": [],
       "description": "Aromatic spice used in Indian desserts."
-    },
-    {
-      "name": "potato",
-      "aliases": [],
-      "category": "vegetable",
-      "risk_level": "low",
-      "safe_for": ["general population"],
-      "avoid_for": [],
-      "description": "Starchy root vegetable commonly used in snack products."
-    },
-    {
-      "name": "palmolein oil",
-      "aliases": ["palm oil"],
-      "category": "fat",
-      "risk_level": "moderate",
-      "safe_for": ["general population"],
-      "avoid_for": ["heart condition", "high cholesterol"],
-      "description": "Refined palm oil high in saturated fats."
-    },
-    {
-      "name": "rice bran oil",
-      "aliases": [],
-      "category": "fat",
-      "risk_level": "low",
-      "safe_for": ["general population"],
-      "avoid_for": [],
-      "description": "Oil extracted from rice bran, often considered heart-friendly compared to other refined oils."
     },
     {
       "name": "onion powder",
@@ -254,6 +219,110 @@
       "safe_for": ["general population"],
       "avoid_for": ["acid sensitivity"],
       "description": "Naturally occurring acid used as a preservative and flavor enhancer."
-    }
+    },
+    {
+    "name": "potato",
+    "category": "vegetable",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": [],
+    "description": "Starchy root vegetable commonly used as the base for chips."
+  },
+  {
+    "name": "palmolein oil",
+    "category": "oil",
+    "risk_level": "moderate",
+    "safe_for": ["general population"],
+    "avoid_for": ["people with high cholesterol", "heart disease patients"],
+    "description": "Refined palm oil used for frying; high in saturated fats."
+  },
+  {
+    "name": "rice bran oil",
+    "category": "oil",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": [],
+    "description": "Oil extracted from rice bran, known for a balanced fatty acid profile."
+  },
+  {
+    "name": "maltodextrin",
+    "category": "additive",
+    "risk_level": "moderate",
+    "safe_for": ["general population"],
+    "avoid_for": ["diabetics"],
+    "description": "A processed carbohydrate used as a filler or thickener; can spike blood sugar."
+  },
+  {
+    "name": "spices and condiments",
+    "category": "flavoring",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": ["people with spice allergies"],
+    "description": "Blend of natural spices used to enhance taste."
+  },
+  {
+    "name": "iodised salt",
+    "category": "mineral",
+    "risk_level": "moderate",
+    "safe_for": ["general population"],
+    "avoid_for": ["people with hypertension"],
+    "description": "Salt fortified with iodine, essential in small amounts but harmful in excess."
+  },
+  {
+    "name": "acidity regulator (330)",
+    "category": "additive",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": [],
+    "description": "Citric acid used to control acidity and improve shelf life."
+  },
+  {
+    "name": "flavour enhancers (627, 631)",
+    "category": "additive",
+    "risk_level": "moderate",
+    "safe_for": ["general population"],
+    "avoid_for": ["people sensitive to MSG-like compounds", "children (excess consumption)"],
+    "description": "Disodium guanylate and disodium inosinate used to intensify taste."
+  },
+  {
+    "name": "beetroot powder",
+    "category": "plant extract",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": [],
+    "description": "Natural coloring and flavoring agent derived from beetroot."
+  },
+  {
+    "name": "yeast extract",
+    "category": "flavoring",
+    "risk_level": "moderate",
+    "safe_for": ["general population"],
+    "avoid_for": ["people sensitive to glutamates"],
+    "description": "Flavor enhancer rich in umami compounds."
+  },
+  {
+    "name": "sunflower oil",
+    "category": "oil",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": [],
+    "description": "Common vegetable oil high in unsaturated fats."
+  },
+  {
+    "name": "buttermilk powder",
+    "category": "dairy",
+    "risk_level": "moderate",
+    "safe_for": ["general population"],
+    "avoid_for": ["lactose intolerant individuals", "milk allergy"],
+    "description": "Dried dairy product adding tangy flavor and creaminess."
+  },
+  {
+    "name": "anticaking agent (551)",
+    "category": "additive",
+    "risk_level": "low",
+    "safe_for": ["general population"],
+    "avoid_for": [],
+    "description": "Silicon dioxide used to prevent clumping in powdered ingredients."
+  }
   ]
 }

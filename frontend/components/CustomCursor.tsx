@@ -27,7 +27,7 @@ const CustomCursor = () => {
     };
 
     const animate = () => {
-      const LERP = 0.12; // lower = more lag/smoothness
+      const LERP = 0.12; 
 
       outer.current.x += (mouse.current.x - outer.current.x) * LERP;
       outer.current.y += (mouse.current.y - outer.current.y) * LERP;
