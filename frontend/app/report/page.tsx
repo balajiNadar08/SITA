@@ -27,7 +27,7 @@ const Page = () => {
     setForm((prev) => ({ ...prev, [field]: value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
     if (!form.title || !form.category || !form.description) {
@@ -35,7 +35,30 @@ const Page = () => {
       return;
     }
 
-    console.log("Submitted:", form);
+    try {
+      const res = await fetch("https://formspree.io/f/xojykwrl", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(form),
+      });
+
+      if (res.ok) {
+        alert("Report submitted successfully!");
+        setForm({
+          title: "",
+          category: "",
+          description: "",
+          email: "",
+        });
+      } else {
+        alert("Failed to submit. Try again.");
+      }
+    } catch (err) {
+      alert("Something went wrong.");
+    }
   };
 
   return (
@@ -43,7 +66,6 @@ const Page = () => {
       className={`min-h-[calc(100vh-80px)] bg-gray-50 flex justify-center pt-20 pb-20 px-4 ${lato.className}`}
     >
       <div className="bg-white rounded-2xl shadow-lg w-full max-w-xl p-10">
-        {/* Heading */}
         <h1
           className={`${playfair.className} text-3xl font-semibold text-gray-900 mb-2`}
         >
