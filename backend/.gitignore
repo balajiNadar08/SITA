@@ -3,3 +3,5 @@
 .env*
 
 google-credentials.json
+
+/rag
