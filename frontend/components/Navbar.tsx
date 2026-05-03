@@ -43,6 +43,13 @@ const Navbar: React.FC = () => {
               </Link>
 
               <Link
+                href="/history"
+                className="text-black border-b-2 border-transparent hover:border-black transition-all duration-200"
+              >
+                History
+              </Link>
+
+              <Link
                 href="/about"
                 className="text-black border-b-2 border-transparent hover:border-black transition-all duration-200"
               >
@@ -122,6 +129,13 @@ const Navbar: React.FC = () => {
             </Link>
 
             <Link
+              href="/history"
+              className="text-black border-b-2 border-transparent hover:border-black transition-all duration-200"
+            >
+              History
+            </Link>
+
+            <Link
               href="/about"
               className="block text-black hover:text-gray-500 transition-colors duration-200"
             >
@@ -136,7 +150,7 @@ const Navbar: React.FC = () => {
             </Link>
 
             <div className="pt-3">
-              <Link href="/auth">
+              <Link href="/auth/login">
                 <button className="w-full px-4 py-2 text-md font-medium text-black border border-black rounded-md hover:bg-black hover:text-white transition">
                   Login
                 </button>
